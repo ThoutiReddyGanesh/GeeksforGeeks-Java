@@ -29,7 +29,7 @@ Explanation: In the first query we need sum from 4 to 4 which is 29. In the seco
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-07T12:57:17.964Z  
+**Submitted:** 2026-12-07T12:58:35.965Z  
 
 ```java
 class Solution {
@@ -39,17 +39,13 @@ class Solution {
         int sum=0;
         for(int i=0;i<arr.length;i++) {
             sum+=arr[i];
-            pre[i]=sum;
+            pre[i+1]=sum;
         }
         for(int i=0;i<queries.length;i++) {
             int st=queries[i][0];
             int end=queries[i][1];
-            if(st==1)
-                al.add(pre[end-1]);
-            else {
-                int q_sum=pre[end-1]-pre[st-2];
-                al.add(q_sum);
-            }
+            int q_sum=pre[end]-pre[st-1];
+            al.add(q_sum);
         }
         return al;
     }
