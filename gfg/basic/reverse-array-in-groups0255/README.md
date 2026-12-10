@@ -25,7 +25,7 @@ Explnation: Since k is greater than the number of remaining elements, the entire
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-10T12:58:53.293Z  
+**Submitted:** 2026-12-10T13:01:25.866Z  
 
 ```java
 class Solution {
@@ -44,14 +44,8 @@ class Solution {
                 l++;
                 m--;
             }
-            if(arr.length-j-1<k){
-                i=j+1;
-                j=arr.length-1;
-            }
-            else{
-                i=i+k;
-                j=j+k;
-            }
+            i=i+k;
+            j=j+k;
         }
     }
 }
