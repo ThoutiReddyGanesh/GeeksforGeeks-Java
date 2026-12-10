@@ -42,12 +42,15 @@ Explanation: The first and last occurrences of 2 are at indices 0 and 3. The ele
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-10T16:20:37.219Z  
+**Submitted:** 2026-12-10T16:24:24.792Z  
 
 ```java
 class Solution{
     public int getCount(int[] arr,int x,int y){
-        int k=-1,m=-1,a=-1,b=-1;
+        int k=-1;
+        int m=-1;
+        int a=-1;
+        int b=-1;
         for(int i=0;i<arr.length;i++){
             if(arr[i]==x){
                 if(k==-1) k=i;
