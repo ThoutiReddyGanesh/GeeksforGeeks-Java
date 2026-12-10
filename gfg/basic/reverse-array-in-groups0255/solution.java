@@ -14,14 +14,8 @@ class Solution {
                 l++;
                 m--;
             }
-            if(arr.length-j-1<k){
-                i=j+1;
-                j=arr.length-1;
-            }
-            else{
-                i=i+k;
-                j=j+k;
-            }
+            i=i+k;
+            j=j+k;
         }
     }
 }
