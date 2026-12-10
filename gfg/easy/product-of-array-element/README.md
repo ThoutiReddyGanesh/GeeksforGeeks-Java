@@ -27,16 +27,17 @@ Explanation:  The product of the array elements is 100000 × 100000 × 100000 = 
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-10T18:21:24.085Z  
+**Submitted:** 2026-12-10T18:21:48.814Z  
 
 ```java
 class Solution {
     public int product(int arr[]) {
+        // code here
         long prod=1;
         for(int i=0;i<arr.length;i++){
             prod=(prod*arr[i])%1000000007;
         }
-        return (int)prod;
+    return (int)prod;
     }
 }
 ```
