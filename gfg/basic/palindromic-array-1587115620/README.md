@@ -31,13 +31,13 @@ Explanation: 20 is not a palindrome hence the output is false.
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-10T13:16:53.711Z  
+**Submitted:** 2026-12-10T13:18:19.447Z  
 
 ```java
 class Solution {
     public static boolean isPalinArray(int[] arr) {
         // code here.
-        ArrayList <Integer> al=new ArrayList<>();
+
         for(int i=0;i<arr.length;i++){
             int temp=arr[i];
             int n=temp;
@@ -47,14 +47,8 @@ class Solution {
                 rev=rev*10+rem;
                 n=n/10;
             }
-                if(rev==temp) al.add(1);
-                else al.add(0);
-                
-            
+                if(rev!=temp)  return false;
         }
-        int pro=1;
-        for(int x:al) pro=pro*x;
-        if(pro==0) return false;
     return true;
 
     }
