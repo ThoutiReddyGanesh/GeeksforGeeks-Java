@@ -1,0 +1,6 @@
+<h2><a href="https://www.geeksforgeeks.org/problems/java-strings-set-15112/1?source=explore">Concatenate and Reverse</a></h2><h3>Difficulty Level : Difficulty: Basic</h3><hr><div class="problems_problem_content__Xm_eO" style="--text-color: var(--problem-text-color);"><p><span style="font-size: 18px;">Given two strings <strong>s1</strong> and <strong>s2</strong>, join s1 and s2 into one string, reverse it, and return the reversed string.</span></p><p><span style="font-size: 18px;"><strong>Examples:</strong></span></p><pre><span style="font-size: 18px;"><strong>Input</strong>: s1 = "Geeks</span><span style="font-size: 18px;">", s2 = "forGeeks</span><span style="font-size: 18px;">"
+<strong>Output:</strong>&nbsp;"skeeGrofskeeG</span><span style="font-size: 18px;">"&nbsp;
+<strong>Explanation</strong>: Joining s1 and s2 to get "GeeksforGeeks" then reversing it to "skeeGrofskeeG".
+</span></pre><pre><span style="font-size: 18px;"><strong>Input: </strong>s1 = "Practice", s2 = "Geeks"
+<strong>Output:&nbsp;</strong>"skeeGecitcarP</span><span style="font-size: 18px;">"
+<strong>Explanation</strong>: Joining s1 and s2 to get "PracticeGeeks" then reversing it to"skeeGecitcarP".</span></pre></div><br><p><span style=font-size:18px><strong>Topic Tags : </strong><br><code>Strings</code>&nbsp;
