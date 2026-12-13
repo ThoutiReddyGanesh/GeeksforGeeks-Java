@@ -1,0 +1,65 @@
+# Minimum Distance in Array
+
+![Difficulty](https://img.shields.io/badge/Difficulty-Easy-green)
+
+## Problem
+
+Given an array,  **arr[]**. Find the minimum index based distance between two different elements of the array,  **x**  and  **y**. Return -1, if either  **x** or  **y** does not exist in the array.
+
+ **Examples:** 
+
+```
+Input: arr[] = [1, 2, 3, 2], x = 1, y = 2
+Output: 1
+Explanation: x = 1 and y = 2. There are two distances between x and y, which are 1 and 3 out of which the least is 1.
+
+```
+
+```
+Input: arr[] = [86, 39, 90, 67, 84, 66, 62], x = 42, y = 12
+Output: -1
+Explanation: x = 42 and y = 12. We return -1 as x and y don't exist in the array.
+```
+
+```
+Input: arr[] = [10, 20, 30, 40, 50], x = 10, y = 50
+Output: 4
+Explanation: The distance between x = 10 (index 0) and y = 50 (index 4) is 4, which is the only distance between them.
+```
+
+## Solution
+
+**Language:** Java  
+**Runtime:** N/A  
+**Memory:** N/A  
+**Submitted:** 2026-12-13T06:34:52.107Z  
+
+```java
+class Solution {
+    int minDist(int arr[],int x,int y) {
+        int i=0,j=1;
+        int min=Integer.MAX_VALUE;
+
+        while(i<arr.length&&j<arr.length){
+            if((arr[i]==x&&arr[j]==y)||(arr[i]==y&&arr[j]==x)){
+                min=Math.min(min,j-i);
+                i++;
+                j=i+1;
+            }
+            else if(arr[i]==x||arr[i]==y){
+                j++;
+            }
+            else{
+                i++;
+                j=i+1;
+            }
+        }
+        if(min==Integer.MAX_VALUE)return -1;
+        return min;
+    }
+}
+```
+
+---
+
+[View on GeeksforGeeks](https://practice.geeksforgeeks.org/problems/minimum-distance-between-two-numbers/1)
