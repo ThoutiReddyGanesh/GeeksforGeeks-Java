@@ -25,7 +25,7 @@ Explanation: Here, there is no pair which are co-primes. Insert 7 between (5, 10
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-13T10:32:29.153Z  
+**Submitted:** 2026-12-14T11:44:15.995Z  
 
 ```java
 class Solution {
@@ -39,8 +39,7 @@ class Solution {
                 c++;
             }
         }
-
-        return c;
+    return c;
     }
 
     int gcd(int a,int b){
