@@ -29,20 +29,25 @@ Explanation: The string has '0' occurring between '1's, so it is not valid.
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-13T12:31:57.098Z  
+**Submitted:** 2026-12-14T14:38:44.482Z  
 
 ```java
+
 class Solution {
     public boolean checkBinary(String s) {
-        // code here
-        int i=s.indexOf('1');
-        int j=s.lastIndexOf('1');
-
-        if(i==-1) return true;
-
-        return s.substring(i,j+1).indexOf('0')==-1;
+        int i=0;
+        while(i<s.length()-1){
+            if(s.charAt(i)=='1' && s.charAt(i+1)=='0'){
+                for(int j=i+2;j<s.length();j++){
+                    if(s.charAt(j)=='1') return false;
+                }
+            }
+            i++;
+        }
+        return true;
     }
 }
+
 ```
 
 ---
