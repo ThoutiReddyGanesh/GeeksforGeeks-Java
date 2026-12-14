@@ -30,43 +30,31 @@ Explanation: Remove 2 'a's, then frequencies become a -> 1, b -> 1 and value bec
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-13T12:26:25.520Z  
+**Submitted:** 2026-12-14T15:47:43.859Z  
 
 ```java
+
 class Solution {
-    int minValue(String s, int k) {
-        // code here
+    int minValue(String s,int k){
         int a[]=new int[26];
-
-        for(int i=0;i<s.length();i++){
+        for(int i=0;i<s.length();i++)
             a[s.charAt(i)-'a']++;
-        }
-
         while(k>0){
-            int max=0;
-            int ind=-1;
-
-            for(int i=0;i<26;i++){
-                if(a[i]>max){
-                    max=a[i];
-                    ind=i;
-                }
+            int ind=0;
+            for(int i=1;i<26;i++){
+                if(a[i]>a[ind]) ind=i;
             }
-
-            if(ind==-1) break;
-
+            if(a[ind]==0) break;
             a[ind]--;
             k--;
         }
-
         int ans=0;
-        for(int i=0;i<26;i++){
+        for(int i=0;i<26;i++)
             ans+=a[i]*a[i];
-        }
-
         return ans;
     }
 }
+
 ```
 
 ---
