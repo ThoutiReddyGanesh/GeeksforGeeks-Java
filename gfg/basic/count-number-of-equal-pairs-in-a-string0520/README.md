@@ -28,7 +28,7 @@ Explanation: The equal pairs are [0, 0], [0, 1], [1, 0], and [1, 1].
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-13T12:53:02.555Z  
+**Submitted:** 2026-12-14T13:56:38.013Z  
 
 ```java
 class Solution {
