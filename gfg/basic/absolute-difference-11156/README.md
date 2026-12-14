@@ -28,7 +28,7 @@ Explanation: 87 89 45 765 123 987 all these numbers have adjacent digits diff as
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-13T10:20:29.889Z  
+**Submitted:** 2026-12-14T13:28:26.164Z  
 
 ```java
 class Solution {
