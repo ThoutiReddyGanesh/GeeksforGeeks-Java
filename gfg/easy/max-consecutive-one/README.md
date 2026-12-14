@@ -31,7 +31,7 @@ Explanation: The maximum number of consecutive 0’s in the array is 4.
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-13T15:46:42.319Z  
+**Submitted:** 2026-12-14T18:50:46.981Z  
 
 ```java
 class Solution {
