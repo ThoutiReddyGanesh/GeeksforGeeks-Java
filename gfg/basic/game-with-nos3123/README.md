@@ -42,7 +42,7 @@ New Array will be [12, 14, 1, 6].
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-10T14:46:54.986Z  
+**Submitted:** 2026-12-14T13:39:10.907Z  
 
 ```java
 class Solution {
