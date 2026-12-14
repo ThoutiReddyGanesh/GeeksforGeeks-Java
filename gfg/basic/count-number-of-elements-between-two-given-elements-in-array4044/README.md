@@ -42,7 +42,7 @@ Explanation: The first and last occurrences of 2 are at indices 0 and 3. The ele
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-10T16:24:24.792Z  
+**Submitted:** 2026-12-14T13:52:21.648Z  
 
 ```java
 class Solution{
