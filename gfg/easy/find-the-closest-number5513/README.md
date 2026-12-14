@@ -27,7 +27,7 @@ Explanation: The absolute difference of 4 is 1 from both 3 and 5. Since both hav
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-10T19:21:12.598Z  
+**Submitted:** 2026-12-14T18:33:10.489Z  
 
 ```java
 class Solution {
