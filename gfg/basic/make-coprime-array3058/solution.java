@@ -9,8 +9,7 @@ class Solution {
                 c++;
             }
         }
-
-        return c;
+    return c;
     }
 
     int gcd(int a,int b){
