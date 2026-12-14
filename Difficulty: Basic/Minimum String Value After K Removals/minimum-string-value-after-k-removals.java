@@ -1,34 +1,21 @@
+
 class Solution {
-    int minValue(String s, int k) {
-        // code here
+    int minValue(String s,int k){
         int a[]=new int[26];
-
-        for(int i=0;i<s.length();i++){
+        for(int i=0;i<s.length();i++)
             a[s.charAt(i)-'a']++;
-        }
-
         while(k>0){
-            int max=0;
-            int ind=-1;
-
-            for(int i=0;i<26;i++){
-                if(a[i]>max){
-                    max=a[i];
-                    ind=i;
-                }
+            int ind=0;
+            for(int i=1;i<26;i++){
+                if(a[i]>a[ind]) ind=i;
             }
-
-            if(ind==-1) break;
-
+            if(a[ind]==0) break;
             a[ind]--;
             k--;
         }
-
         int ans=0;
-        for(int i=0;i<26;i++){
+        for(int i=0;i<26;i++)
             ans+=a[i]*a[i];
-        }
-
         return ans;
     }
 }
