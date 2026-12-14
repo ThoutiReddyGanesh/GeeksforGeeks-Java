@@ -1,11 +1,15 @@
+
 class Solution {
     public boolean checkBinary(String s) {
-        // code here
-        int i=s.indexOf('1');
-        int j=s.lastIndexOf('1');
-
-        if(i==-1) return true;
-
-        return s.substring(i,j+1).indexOf('0')==-1;
+        int i=0;
+        while(i<s.length()-1){
+            if(s.charAt(i)=='1' && s.charAt(i+1)=='0'){
+                for(int j=i+2;j<s.length();j++){
+                    if(s.charAt(j)=='1') return false;
+                }
+            }
+            i++;
+        }
+        return true;
     }
 }
