@@ -37,7 +37,7 @@ Explanation: Following the path NESNWES and E gets you at the same final point. 
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-13T12:36:42.906Z  
+**Submitted:** 2026-12-14T15:22:11.182Z  
 
 ```java
 class Solution {
