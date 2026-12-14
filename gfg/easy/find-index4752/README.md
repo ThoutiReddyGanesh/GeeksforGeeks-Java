@@ -1,4 +1,4 @@
-# First and Last in Unosrted
+# First and Last in Unsorted
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Easy-green)
 
@@ -28,7 +28,6 @@ Explanation: 4 appears first time and last time at index 2.
 Input: arr = [7, 8, 6], key = 2
 Output: [-1, -1]
 Explanation: Since 2 does not appear in the array, we will return -1 for both the start and end indices.
-
 ```
 
 ## Solution
@@ -36,7 +35,7 @@ Explanation: Since 2 does not appear in the array, we will return -1 for both th
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-10T18:32:53.458Z  
+**Submitted:** 2026-12-14T16:42:43.634Z  
 
 ```java
 class Solution {
