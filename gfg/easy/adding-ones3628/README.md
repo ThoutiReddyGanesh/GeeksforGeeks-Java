@@ -29,7 +29,7 @@ Explanation: Initially, arr[] = [0, 0]. After the first update 1, the array beco
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-13T15:49:34.947Z  
+**Submitted:** 2026-12-14T18:23:21.725Z  
 
 ```java
 class Solution {
