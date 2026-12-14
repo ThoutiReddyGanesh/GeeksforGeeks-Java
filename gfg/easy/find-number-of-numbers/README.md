@@ -26,7 +26,7 @@ Explanation: Here, digit 3 appears in the whole array 0 times.
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-13T14:49:40.463Z  
+**Submitted:** 2026-12-14T17:06:55.880Z  
 
 ```java
 class Solution {
