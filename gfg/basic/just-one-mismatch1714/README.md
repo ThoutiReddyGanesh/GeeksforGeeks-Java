@@ -25,7 +25,7 @@ Explanation: No string in the array differs from "apple" by exactly one characte
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-13T12:50:49.017Z  
+**Submitted:** 2026-12-14T14:23:14.662Z  
 
 ```java
 class Solution {
