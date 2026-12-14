@@ -35,7 +35,7 @@ Explanation: As no element in arr[] is greater than 100, return the length of ar
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-13T13:57:53.322Z  
+**Submitted:** 2026-12-14T16:13:35.975Z  
 
 ```java
 class Solution {
