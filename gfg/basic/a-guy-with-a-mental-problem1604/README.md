@@ -28,7 +28,7 @@ Explanation: Starting with technique 1 yields the minimum total time of 5.
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-13T10:50:16.502Z  
+**Submitted:** 2026-12-14T12:59:39.808Z  
 
 ```java
 class Solution {
