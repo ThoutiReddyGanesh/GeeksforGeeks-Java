@@ -29,7 +29,7 @@ Explanation: For each element except 9 the greatest element on its right is 9.
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-13T06:47:31.650Z  
+**Submitted:** 2026-12-14T18:17:33.619Z  
 
 ```java
 class Solution {
