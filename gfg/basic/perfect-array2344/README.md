@@ -25,7 +25,7 @@ Explanation: The array does not follow the required pattern of strictly increasi
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-13T10:52:34.270Z  
+**Submitted:** 2026-12-14T13:19:21.462Z  
 
 ```java
 class Solution {
