@@ -38,7 +38,7 @@ Explanation: After removing the trailing zeros from the fractional part, the num
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-13T12:39:12.089Z  
+**Submitted:** 2026-12-14T15:35:51.065Z  
 
 ```java
 class Solution {
