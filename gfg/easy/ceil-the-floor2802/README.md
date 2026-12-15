@@ -31,7 +31,7 @@ Explanation: Floor of 10 is 8 but ceil of 10 is not possible.
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-13T13:51:18.527Z  
+**Submitted:** 2026-12-15T01:51:08.341Z  
 
 ```java
 class Solution {
