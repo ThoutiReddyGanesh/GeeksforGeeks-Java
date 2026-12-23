@@ -33,9 +33,9 @@ Backtrack to 2 and visit 4 → Final Output: 0, 1, 2, 3, 4
 ## Solution
 
 **Language:** Java  
-**Runtime:** 0.24 s  
+**Runtime:** 0.23 s  
 **Memory:** N/A  
-**Submitted:** 2026-12-23T04:37:16.707Z  
+**Submitted:** 2026-12-23T04:41:34.082Z  
 
 ```java
 class Solution {
@@ -45,7 +45,7 @@ class Solution {
         al.add(st);
         for(int i=0;i<adj.get(st).size();i++){
             int v=adj.get(st).get(i);
-            if(vis[v]==0){
+            if(vis[v]!=1){
                 dfs(adj,al,vis,v);
             }
         }
