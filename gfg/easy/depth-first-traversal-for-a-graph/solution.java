@@ -5,7 +5,7 @@ class Solution {
         al.add(st);
         for(int i=0;i<adj.get(st).size();i++){
             int v=adj.get(st).get(i);
-            if(vis[v]==0){
+            if(vis[v]!=1){
                 dfs(adj,al,vis,v);
             }
         }
